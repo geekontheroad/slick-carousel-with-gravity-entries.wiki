@@ -17,12 +17,12 @@ Currently, the shortcode offers several parameters, with four being required:
 
 **Shortcode example**:  [gf_rating_carousel form_id=1 name=2 stars=3 text=4 company=5 function=6 url=7 page_size=100 dark_mode=true]
 
-### Conditional entries
+## Conditional entries
 Additionally, the shortcode allows for conditional loading of entries based on the value of a field within each entry. This enables the use of the same form to review different products, ensuring that each review appears on the relevant page.
 
 Use case: add a select field to your form and populate it with all your products. In your shortcode you can use the conditional parameters to filter entries based on the product selection by the user.
 
-## Conditional parameters:
+### Conditional parameters:
 **conditional** : _true or false, defaults to false_
 **conditional_field **: _the id of the conditional field that you want to use_
 **conditional_value **: _the value the field should match_
