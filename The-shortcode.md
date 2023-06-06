@@ -5,8 +5,9 @@ Currently, the shortcode offers several parameters, with four being required:
 **name**: _Define the field ID for the name field in the form. This field is expected to be of the name type, with at least first and last name enabled._
 **stars**: _This field ID corresponds to the survey rating field, where the choice values range from 1 to 5._
 **text**: _This field ID represents the text or paragraph field that contains the review text._
+**email** _This field ID represents the email and will be used to get the gravatar url_
 
-**Shortcode example**: [gf_rating_carousel form_id=1 name=2 stars=3 text=4]
+**Shortcode example**: [gf_rating_carousel form_id=1 name=2 stars=3 text=4 email=5]
 
 ## Optional Parameters:
 **company**: _This is the field ID of a text field that holds the company name._
